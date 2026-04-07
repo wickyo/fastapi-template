@@ -1,0 +1,59 @@
+app_host = "0.0.0.0"
+app_port = 8000
+app_reload = false
+app_workers = 4
+app_enable_docs = false
+cors_allow_origins = ["https://your-frontend.example.com"]
+app_secret_key = "replace-with-a-long-random-secret"
+access_token_expire_minutes = 30
+algorithm = "HS256"
+log_level = "INFO"
+log_dir = "logs"
+redis_key_prefix = "starter"
+
+scheduler_enabled = true
+scheduler_timezone = "Asia/Shanghai"
+hot_cache_interval_seconds = 300
+plc_poll_interval_seconds = 10
+
+[mysql.identity]
+host = "prod-mysql-identity"
+port = 3306
+user = "app_user"
+password = "app_password"
+database = "enterprise_identity"
+
+[mysql.business]
+host = "prod-mysql-business"
+port = 3306
+user = "app_user"
+password = "app_password"
+database = "enterprise_business"
+
+[redis.auth]
+host = "prod-redis-auth"
+port = 6379
+password = ""
+database = 0
+
+[redis.cache]
+host = "prod-redis-cache"
+port = 6379
+password = ""
+database = 1
+
+[mongo.audit]
+host = "prod-mongo-audit"
+port = 27017
+user = "app_user"
+password = "app_password"
+auth_db = "admin"
+database = "enterprise_audit"
+
+[mongo.plc]
+host = "prod-mongo-plc"
+port = 27017
+user = "app_user"
+password = "app_password"
+auth_db = "admin"
+database = "enterprise_plc"

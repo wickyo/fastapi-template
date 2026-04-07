@@ -1,0 +1,60 @@
+app_name = "FastAPI Enterprise Starter"
+app_host = "0.0.0.0"
+app_port = 8000
+app_reload = true
+app_enable_docs = true
+cors_allow_origins = ["*"]
+app_secret_key = "change-me-in-development"
+access_token_expire_minutes = 60
+algorithm = "HS256"
+log_level = "INFO"
+log_dir = "logs"
+redis_key_prefix = "starter"
+
+# Scheduler demo configuration
+scheduler_enabled = true
+scheduler_timezone = "Asia/Shanghai"
+hot_cache_interval_seconds = 300
+plc_poll_interval_seconds = 10
+
+[mysql.identity]
+host = "mysql"
+port = 3306
+user = "app_user"
+password = "app_password"
+database = "enterprise_identity"
+
+[mysql.business]
+host = "mysql"
+port = 3306
+user = "app_user"
+password = "app_password"
+database = "enterprise_business"
+
+[redis.auth]
+host = "redis"
+port = 6379
+password = ""
+database = 0
+
+[redis.cache]
+host = "redis"
+port = 6379
+password = ""
+database = 1
+
+[mongo.audit]
+host = "mongodb"
+port = 27017
+user = "app_user"
+password = "app_password"
+auth_db = "admin"
+database = "enterprise_audit"
+
+[mongo.plc]
+host = "mongodb"
+port = 27017
+user = "app_user"
+password = "app_password"
+auth_db = "admin"
+database = "enterprise_plc"
